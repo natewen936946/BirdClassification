@@ -1,0 +1,14 @@
+bird_env/
+*.pth
+*.pt
+*.dylib
+bird_env/
+*.pth
+*.pt
+*.dylib
+__pycache__/
+bird_env/
+*.pth
+*.pt
+*.dylib
+__pycache__/
